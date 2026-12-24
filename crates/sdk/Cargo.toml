@@ -1,0 +1,20 @@
+[package]
+name = "sdk"
+description = "What a game links against: tables, the game trait, inputs and commands"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT OR Apache-2.0"
+publish.workspace = true
+
+[package.metadata.dev]
+targets = ["wasm32-unknown-unknown"]
+
+[lints]
+workspace = true
+
+[dependencies]
+bytemuck.workspace = true
+game-interface.workspace = true
+glam.workspace = true
+sdk-macros.workspace = true

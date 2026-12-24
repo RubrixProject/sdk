@@ -1,0 +1,29 @@
+[package]
+name = "village"
+description = "One game in several versions: what happens to a running game when its code changes"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "0BSD"
+publish.workspace = true
+
+[package.metadata.dev]
+targets = ["wasm32-unknown-unknown"]
+
+[lints]
+workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+sdk.workspace = true
+
+# Later versions of the same game.
+[[example]]
+name = "village_tidied"
+crate-type = ["cdylib"]
+
+[[example]]
+name = "village_2"
+crate-type = ["cdylib"]

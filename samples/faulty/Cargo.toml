@@ -1,0 +1,22 @@
+[package]
+name = "faulty"
+description = "Does on request what a game must not do, for tests of the engine"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "0BSD"
+publish.workspace = true
+
+[package.metadata.dev]
+targets = ["wasm32-unknown-unknown"]
+
+[lints]
+workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+bytemuck.workspace = true
+game-interface.workspace = true
+sdk.workspace = true

@@ -1,0 +1,26 @@
+[package]
+name = "playground"
+description = "Walk, jump and climb through a course, collect coins, and push and throw what lies around"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "0BSD"
+publish.workspace = true
+
+[package.metadata.dev]
+targets = ["wasm32-unknown-unknown"]
+
+# What stands around the game, for `dev run`, `dev play` and `dev render`.
+[package.metadata.game]
+scenery = "valley"
+count = 20000
+open = 45.0
+
+[lints]
+workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+sdk.workspace = true

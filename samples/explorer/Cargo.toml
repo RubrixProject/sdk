@@ -1,0 +1,23 @@
+[package]
+name = "explorer"
+description = "Walk through any authored level, alone or with other players"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "0BSD"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+sdk.workspace = true
+
+[package.metadata.dev]
+targets = ["wasm32-unknown-unknown"]
+
+[package.metadata.game]
+scenery = "floor"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
